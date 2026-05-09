@@ -85,11 +85,3 @@ data/ab-1m/books.dat
 data/ab-1m/triplet.dat
 data/ab-1m/ab2fb.txt
 ```
-
-## Notes
-
-- Only one README is kept at the project root.
-- The GridWorld experiment is described as Cal-LAICA.
-- The recommendation experiments are described as CAL-QL on ML-1M and AB-1M.
-- All project imports use package paths such as `cal_laica...` and `recsys_calql...`, not working-directory-dependent imports.
-- All default data and output paths are relative to the project root.
